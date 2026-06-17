@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="Vespera.Api/Vespera.Api.csproj" />
+  <Project Path="Vespera.Core/Vespera.Core.csproj" Id="042186fc-4740-42b7-a7ba-7390525164c1" />
+  <Project Path="Vespera.Infrastructure/Vespera.Infrastructure.csproj" Id="5fbfd04d-f7ce-4f00-a534-1d152079f909" />
 </Solution>
