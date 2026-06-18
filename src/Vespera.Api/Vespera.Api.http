@@ -1,0 +1,14 @@
+@Vespera.Api_HostAddress = http://localhost:5112
+
+### Register a New Downstream App
+POST {{Vespera.Api_HostAddress}}/api/applications
+Content-Type: application/json
+
+{
+  "name": "DevMetrics Dashboard",
+  "category": "Developer Tools"
+}
+
+### List All Registered Applications
+GET {{Vespera.Api_HostAddress}}/api/applications
+Accept: application/json
